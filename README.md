@@ -26,8 +26,8 @@ The full report is in [results/report.html](results/report.html) (download it an
 ## Run it
 
 ```bash
-git clone https://github.com/Belaalos/api-load-test-locust.git
-cd api-load-test-locust
+git clone https://github.com/Belaalos/api-performance-locust-tests.git
+cd api-performance-locust-tests
 pip install -r requirements.txt
 locust -f locustfile.py --headless -u 5 -r 1 -t 30s --csv results/run --html results/report.html
 ```
