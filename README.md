@@ -1,5 +1,7 @@
 # API load test with Locust
 
+![CI](https://github.com/Belaalos/api-performance-locust-tests/actions/workflows/load-test.yml/badge.svg)
+
 A small performance test for the public [JSONPlaceholder](https://jsonplaceholder.typicode.com) API, written in Python with [Locust](https://locust.io). It is my first performance testing project, so I kept it simple and readable.
 
 ![Locust report](docs/report.png)
